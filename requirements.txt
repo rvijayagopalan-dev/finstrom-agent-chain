@@ -1,0 +1,8 @@
+langchain
+langgraph
+fastapi
+uvicorn
+faiss-cpu
+openai
+newsapi-python
+alpaca-trade-api
